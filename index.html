@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./docs/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&display=swap" rel="stylesheet">
+    <title>Ken Carson - Great Chaos</title>
+</head>
+<body>
+    <!-- Прелоадер -->
+    <div id="preloader">
+        <div class="ken-loader">
+            <div class="ken-text">X</div>
+            <div class="ken-subtitle">GREAT CHAOS</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Видео фон -->
+    <div class="video-bg">
+        <video autoplay muted loop id="bgVideo">
+            <source src="./docs/img/Ken Carson - margiela (Official Music Video) (1).mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+   
+    <!-- Основной контент -->
+    <div class="main-content-wrapper" id="content">
+        <!-- Header -->
+        <header class="header-main">
+            <div class="header-container">
+                <a class="nav-links" href="#">Ken Carson</a>
+                <button class="vibe-btn" id="changeVibeBtn">CHANGE VIBE</button>
+            </div>
+
+        </header>
+
+        <!-- Hero Section -->
+        <main class="main-content">
+            <div class="hero-section">
+                <h1 class="hero-title">GREAT CHAOS</h1>
+                <p class="hero-subtitle">OVERSEAS TOUR 2024</p>
+                <div class="cta-buttons">
+                    <a href="https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX">
+                    <button class="cta-btn" id="listenBtn">LISTEN NOW</button>
+                    </a>
+                    <a href="https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX/concerts">
+                    <button class="cta-btn secondary" id="tourBtn">TOUR DATES</button>
+                    </a>
+                    <button class="cta-btn secondary" onclick="openRegisterModal()">JOIN COMMUNITY</button>
+                </div>
+            </div>
+
+            <!-- Счетчики -->
+            <section class="stats-section">
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="1250000">0</div>
+                        <div class="stat-label">MONTHLY LISTENERS</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">CITIES TOURED</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="500000">0</div>
+                        <div class="stat-label">ALBUMS SOLD</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Альбомы -->
+            <section class="albums-section">
+                <h2 class="section-title">DISCOGRAPHY</h2>
+                <div class="album-cards">
+                    <div class="album-card">
+                        <div class="album-cover great-chaos">GC</div>
+                        <h3>GREAT CHAOS</h3>
+                        <p>2023 • 12 tracks</p>
+                    </div>
+                    <div class="album-card">
+                        <div class="album-cover x">X</div>
+                        <h3>X</h3>
+                        <p>2022 • 10 tracks</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="social-links">
+                <a href="https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX">SPOTIFY</a>
+                <a href="https://music.apple.com/us/artist/ken-carson/1434801023">APPLE MUSIC</a>
+                <a href="https://www.instagram.com/?hl=ru">INSTAGRAM</a>
+                <a href="https://www.youtube.com/channel/UCtjO8cix9XxwOcAv6nww-TQ">YOUTUBE</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно регистрации -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>JOIN THE GREAT CHAOS</h2>
+            <p class="modal-subtitle">Get exclusive access to new music, merch drops, and tour dates</p>
+            <form class="register-form">
+                <div class="input-group">
+                    <input type="text" placeholder="USERNAME" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="EMAIL ADDRESS" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" placeholder="PASSWORD" required>
+                </div>
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" required>
+                        I agree to receive news and updates
+                    </label>
+                </div>
+                <button type="submit" class="register-btn">SIGN UP NOW</button>
+            </form>
+            <div class="modal-footer">
+                <p>Already part of the chaos? <a href="#" class="login-link">LOG IN</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./docs/js/script.js"></script>
+</body>
+</html>
